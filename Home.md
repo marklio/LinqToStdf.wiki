@@ -1,3 +1,3 @@
 Welcome to the LinqToStdf wiki!
 
-[We need corrupt STDFs]
+[We need corrupt STDFs](CorruptStdfs)
